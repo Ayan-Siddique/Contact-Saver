@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  text-decoration: none;
+  color: #fff;
+}
+
+body {
+  background: #0f0f0f;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: 0.5s;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  gap: 1rem;
+  z-index: 99;
+}
+
+.navbar input {
+  padding: 0.6rem 2.5rem;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  background: rgba(0, 0, 0, 0.861);
+  color: #fff;
+  transition: 0.3s;
+}
+
+.navbar input:focus {
+  background: rgba(255,255,255,0.25);
+}
+
+.navbar .add-btn {
+  background: linear-gradient(135deg, #ff4ecb, #7d2cff);
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+  box-shadow: 0 0 12px #ff4ecb;
+}
+
+.navbar .add-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #ff4ecb;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  background: linear-gradient(135deg, #00e0ff, #00ff85);
+  border: none;
+  border-radius: 30px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #0f0f0f;
+  box-shadow: 0 0 12px #00ffcc;
+  transition: 0.3s;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00ffcc;
+}
+
+/* Form Modal */
+.hidden{
+  display: none;
+}
+.form-container { 
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  z-index: 10;
+  
+}
+
+.form-box {
+  background: rgba(20,20,20,0.95);
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 2rem;
+  border-radius: 20px;
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0 0 25px rgba(255,255,255,0.1);
+  animation: pop 0.4s ease;
+  position: fixed;
+  left: 40%;
+  top: 15%;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.form-box h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #ff4ecb, #7d2cff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.form-box input, .form-box select {
+  padding: 0.8rem 1rem;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  transition: 0.3s;
+}
+
+.form-box input:focus, .form-box select:focus {
+  background: rgba(255,255,255,0.2);
+}
+
+#save{
+  padding: 0.8rem;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff4ecb, #7d2cff);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 15px #7d2cff;
+}
+
+#save:hover {
+  box-shadow: 0 0 25px #ff4eca3d;
+
+}
+
+#btn-close {
+  background-color: rgb(34, 34, 34);
+  border: none;
+  border-radius: 10px;
+  padding: 0.8rem;
+}
+option{
+    color: #0f0f0f;
+}
+/* Card Layout */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 2rem;
+  justify-content: center;
+}
+
+.card {
+  width: 220px;
+  height: 300px;
+  border-radius: 20px;
+  overflow: hidden;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1rem;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  box-shadow: 0 0 20px rgba(255,255,255,0.1);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 25px rgba(41, 41, 41, 0.291);
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.85), rgba(0,0,0,0));
+}
+
+.card-content {
+  position: relative;
+  z-index: 2;
+}
+
+.card h3 {
+  text-transform: capitalize;
+  font-size: 1.2rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Light Theme */
+body.light {
+  background: #f8f9fa;
+  color: #222;
+}
+body.light .navbar {
+  background: rgba(0,0,0,0.05);
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+body.light .navbar input {
+  background: rgba(0,0,0,0.05);
+  color: #222;
+}
+body.light .card {
+  color: #111;
+}

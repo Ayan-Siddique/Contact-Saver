@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="navbar">
+      <input type="text" id="search" placeholder="Search...">
+      <button class="add-btn" id="add-btn">+</button>
+  </div>
+
+  <!-- Form (Hidden by default) -->
+  <div class="form-container hidden" id="form-container">
+    <form class="form-box">
+      <h2>Add Contact</h2>
+      <input type="text" id="name" placeholder="Name" required>
+      <input type="text" id="phone" placeholder="Phone" required>
+      <select id="relation" required>
+        <option value="">Relation</option>
+        <option>Family</option>
+        <option>Friend</option>
+        <option>Work</option>
+        <option>Other</option>
+      </select>
+      <input type="text" id="image" placeholder="Image URL" required>
+      <input type="submit" id="save" value="save">
+      <button id="btn-close">close</button>
+    </form>
+  </div>
+
+  <!-- Pre-built cards -->
+  <div class="card-container">
+    <h1>No Contact Found</h1>
+    </div>
+    
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
